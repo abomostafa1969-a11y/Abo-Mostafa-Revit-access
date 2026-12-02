@@ -1,3 +1,2 @@
 # Abo Mostafa Revit - allowed Autodesk accounts
 # one line per account: sha256("AMR-U:" + autodesk username in lower case)
-c378e6461c46f6ed25def55a74b411362aa19864c48aa0be401923727cd2b137
